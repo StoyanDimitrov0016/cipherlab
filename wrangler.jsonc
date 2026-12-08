@@ -4,4 +4,6 @@
   "compatibility_date": "2026-12-01",
   "compatibility_flags": ["nodejs_compat"],
   "main": "@tanstack/react-start/server-entry",
+  // Serve prerendered pages at /hashing, not via a redirect to /hashing/.
+  "assets": { "html_handling": "drop-trailing-slash" },
 }
