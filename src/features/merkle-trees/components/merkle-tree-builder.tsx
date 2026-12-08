@@ -7,14 +7,14 @@ import { Input } from '@/shared/ui/input'
 import { MerkleNode } from './merkle-node'
 
 export const MERKLE_LEAVES = [
-  'Alice pays Bob 5',
-  'Bob pays Carol 2',
-  'Carol pays Dave 1',
-  'Dave pays Erin 3',
-  'Erin pays Frank 4',
-  'Frank pays Grace 2',
-  'Grace pays Heidi 1',
-  'Heidi pays Alice 6',
+  'readme.md',
+  'logo.svg',
+  'report.pdf',
+  'photo-1.jpg',
+  'notes.txt',
+  'intro.mp3',
+  'data.csv',
+  'backup.zip',
 ]
 
 const LEVEL_NAMES = ['Leaf hashes', 'Pairs', 'Quarters', 'Root']
@@ -32,7 +32,7 @@ export function MerkleTreeBuilder() {
           return (
             <div key={l}>
               <Caption>
-                {l === depth - 1 ? 'Root · covers everything' : (LEVEL_NAMES[l] ?? `Level ${l}`)}
+                {l === depth - 1 ? 'Root: covers everything' : (LEVEL_NAMES[l] ?? `Level ${l}`)}
               </Caption>
               <div className="mt-2 grid grid-cols-8">
                 {level.map((hash, i) => (
@@ -49,7 +49,7 @@ export function MerkleTreeBuilder() {
           )
         })}
         <div>
-          <Caption>The items · edit any of them</Caption>
+          <Caption>The items: edit any of them</Caption>
           <div className="mt-2 grid grid-cols-2 gap-2 lg:grid-cols-4">
             {leaves.map((leaf, i) => (
               <Input

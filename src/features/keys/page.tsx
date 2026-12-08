@@ -49,7 +49,7 @@ export function KeysPage() {
           </p>
           <p>
             Edit the private key below, or roll a new one. The public key is computed live on the
-            real Bitcoin curve, using the double-and-add loop from the last chapter. A key of 1
+            real secp256k1 curve, using the double-and-add loop from the last chapter. A key of 1
             gives G itself; a key of 2 gives 2G. Notice how little a one-digit change in the private
             key resembles the public key: there is no visible relationship to exploit.
           </p>

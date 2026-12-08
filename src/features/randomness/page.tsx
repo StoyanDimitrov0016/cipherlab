@@ -13,7 +13,7 @@ export function RandomnessPage() {
       <Lesson>
         <p>
           Every system in this course ends up resting on one thing: a secret number that nobody else
-          can guess. Hashes, signatures and wallets are all machinery built <em>around</em> that
+          can guess. Hashes, signatures and encryption are all machinery built <em>around</em> that
           number. If it is guessable, the machinery protects nothing, however elegant it is.
         </p>
         <p>
@@ -95,8 +95,9 @@ export function RandomnessPage() {
         <Callout kind="warning" title="This has happened, repeatedly">
           A 2006 change to Debian's OpenSSL left key generation seeded by little more than the
           process ID, so only about 32,000 different keys existed. In 2013 a flaw in Android's
-          random generator made Bitcoin wallets reuse a signing nonce, and funds were stolen
-          (chapter 7 shows how). In both cases the maths was perfect; the randomness was not.
+          random generator made apps reuse a signing nonce, and private keys were recovered from the
+          signatures (chapter 7 shows how). In both cases the maths was perfect; the randomness was
+          not.
         </Callout>
       </Section>
 

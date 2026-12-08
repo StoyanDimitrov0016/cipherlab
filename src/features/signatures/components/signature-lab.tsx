@@ -34,7 +34,7 @@ export function SignatureLab() {
     publicPoint,
   } = useSignatureLab({
     initialKey: '5ae7c4b1d60f3392e8a1f47c0b9d25e6c13a70f8d4b92e6a05c71f3d8e2b4a96',
-    initialMessage: 'Pay Bob 5 coins',
+    initialMessage: 'Meet Bob at noon',
   })
   const verified = check?.valid === true
 
@@ -69,17 +69,17 @@ export function SignatureLab() {
           </div>
           <div className="grid gap-4">
             <div>
-              <Caption>1 · z = SHA-256(message)</Caption>
+              <Caption>1. z = SHA-256(message)</Caption>
               <HashText className="mt-1 text-foreground/90">{hex64(z)}</HashText>
             </div>
             <div>
-              <Caption>2 · random nonce k, then r = x-coordinate of k·G</Caption>
+              <Caption>2. random nonce k, then r = x-coordinate of k·G</Caption>
               <HashText className="mt-1 text-primary">
                 {signing ? hex64(signing.signature.r) : '·'.repeat(64)}
               </HashText>
             </div>
             <div>
-              <Caption>3 · s = k⁻¹ (z + r·d) mod n</Caption>
+              <Caption>3. s = k⁻¹ (z + r·d) mod n</Caption>
               <HashText className="mt-1 text-primary">
                 {signing ? hex64(signing.signature.s) : '·'.repeat(64)}
               </HashText>
@@ -118,7 +118,7 @@ export function SignatureLab() {
           </div>
           <div className="grid gap-4">
             <div>
-              <Caption>Public key Q · x</Caption>
+              <Caption>Public key Q, x</Caption>
               <HashText className="mt-1 text-foreground/90">
                 {publicPoint ? hex64(publicPoint.x) : '·'.repeat(64)}
               </HashText>

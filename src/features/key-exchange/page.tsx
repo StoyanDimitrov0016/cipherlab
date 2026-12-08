@@ -102,9 +102,9 @@ export function KeyExchangePage() {
           <p>
             That finishes the toolbox: hashes (fingerprints), Merkle trees (fingerprints of many
             things), curves and keys (one-way public identities), signatures (proof of approval) and
-            key exchange (secrets in public). Bitcoin's base layer uses the signature and hash parts
-            directly; key exchange shows up around it, for instance in the encrypted connections of
-            the Lightning Network. The next part combines all of it.
+            key exchange (secrets in public). All of it is in daily use: hashes and signatures
+            protect software updates, and key exchange sets up the encrypted connection your browser
+            is using right now. The next part combines every piece into a working cryptocurrency.
           </p>
         </Lesson>
       </Section>

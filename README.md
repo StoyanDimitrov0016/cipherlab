@@ -1,6 +1,6 @@
 # Cipherlab
 
-_Cryptography, by hand._ An interactive course that builds up Bitcoin's cryptography from scratch. Every idea has a live widget
+_Cryptography, by hand._ An interactive course that builds modern cryptography from scratch, ending with Bitcoin as a worked example. Every idea has a live widget
 next to the text, and every number comes from real implementations (SHA-256, MD5, SHA-512, HMAC,
 RIPEMD-160, secp256k1, ECDSA, BIP 32, Merkle trees) written in TypeScript with `BigInt` and checked
 against Node's `crypto`.

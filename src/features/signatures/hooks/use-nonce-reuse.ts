@@ -9,7 +9,7 @@ import {
 import { publicKey } from '@/shared/crypto/secp256k1'
 
 const PRIVATE_KEY = 0x3f9a6c1e5d2b7084a1c6e93d0f58b247a6d1c3e90b5f2a8174cd6e0953ba81f7n
-const MESSAGES = ['Pay Alice 1 coin', 'Pay Mallory 100 coins'] as const
+const MESSAGES = ['Meet Alice at noon', 'Meet Mallory at midnight'] as const
 
 export function useNonceReuse() {
   const [reuse, setReuse] = useState(true)

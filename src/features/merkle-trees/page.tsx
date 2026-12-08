@@ -11,9 +11,9 @@ export function MerkleTreesPage() {
     <ChapterLayout chapter="/merkle-trees">
       <Lesson>
         <p>
-          A hash fingerprints one thing. What if you have a thousand things, such as the payments in
-          a day, and want one fingerprint for all of them, with the extra power to show later that
-          any single item was part of it, without handing over the whole list?
+          A hash fingerprints one thing. What if you have a thousand things, such as the files in a
+          download, and want one fingerprint for all of them, with the extra power to show later
+          that any single item was part of it, without handing over the whole list?
         </p>
         <p>
           The answer is a <strong>Merkle tree</strong>, invented by Ralph Merkle in 1979. It is
@@ -28,7 +28,7 @@ export function MerkleTreesPage() {
             Start by hashing every item: these are the leaves. Then hash each neighbouring pair of
             hashes together to make the next level, which is half as long. Repeat until a single
             hash remains: the <strong>root</strong>. If a level has an odd number of hashes, the
-            last one is paired with itself, which is what Bitcoin does.
+            last one is paired with itself.
           </p>
           <p>
             The root depends on every leaf. Edit any item below and the hashes along its path to the
@@ -60,17 +60,18 @@ export function MerkleTreesPage() {
         </Lesson>
         <Callout kind="takeaway" title="Logarithmic, not linear">
           A tree of a million items needs only about 20 hashes (640 bytes) to prove one of them.
-          This is how light wallets confirm a payment without downloading a whole block.
+          This is how a phone can check that one file belongs to a huge collection without
+          downloading all of it.
         </Callout>
         <MerkleProofDemo />
       </Section>
 
-      <Section id="next" kicker="Where this goes" title="A fingerprint for a whole block">
+      <Section id="next" kicker="Where this goes" title="A fingerprint for a whole collection">
         <Lesson>
           <p>
-            A block of transactions is summarised by the Merkle root of its transaction hashes, and
-            only that one hash goes into the block header. That is the last primitive. Next we turn
-            to proving identity: public and private keys.
+            Software downloads, version-control histories and certificate logs all summarise huge
+            collections by a single Merkle root. That is the last primitive. Next we turn to proving
+            identity: public and private keys.
           </p>
         </Lesson>
       </Section>

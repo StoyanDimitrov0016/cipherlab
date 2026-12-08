@@ -17,8 +17,8 @@ export function EllipticCurvesPage() {
           Chapter 3 gave us one "easy forwards, hopeless backwards" operation: raising a number to a
           power on a clock. This chapter builds a second, with a strange twist. Instead of
           multiplying <em>numbers</em>, we add <em>points on a curve</em>, and it turns out to give
-          the same one-way street with much smaller numbers. It is the engine under Bitcoin's keys
-          and signatures.
+          the same one-way street with much smaller numbers. It is the engine under modern public
+          keys and signatures.
         </p>
       </Lesson>
 
@@ -27,9 +27,9 @@ export function EllipticCurvesPage() {
         <Lesson>
           <p>
             An elliptic curve (despite the name, nothing to do with ellipses) is every pair (x, y)
-            satisfying an equation of the form <code>y² = x³ + ax + b</code>. Bitcoin uses the
-            simplest case, <strong>y² = x³ + 7</strong>. Over ordinary numbers it draws a smooth,
-            symmetric curve with a single hump to the left and two arms flaring out to the right.
+            satisfying an equation of the form <code>y² = x³ + ax + b</code>. We use the simplest
+            case, <strong>y² = x³ + 7</strong>. Over ordinary numbers it draws a smooth, symmetric
+            curve with a single hump to the left and two arms flaring out to the right.
           </p>
         </Lesson>
         <Subheading>Put it on a clock</Subheading>
@@ -124,18 +124,18 @@ export function EllipticCurvesPage() {
       </Section>
 
       <Section id="real" kicker="At full size" title="The real parameters">
-        <Subheading>Bitcoin's curve, secp256k1</Subheading>
+        <Subheading>The real curve, secp256k1</Subheading>
         <Lesson>
           <p>
-            Everything you just did with a prime near 100 is done by Bitcoin with the numbers below:
-            the same equation, a 256-bit prime, a fixed generator, and a group of about 2²⁵⁶ points.
-            These are not examples; they are the constants the later chapters run on.
+            Everything you just did with a prime near 100 is done in practice with the numbers
+            below: the same equation, a 256-bit prime, a fixed generator, and a group of about 2²⁵⁶
+            points. These are not examples; they are the constants the later chapters run on.
           </p>
         </Lesson>
         <Callout kind="note" title="Why these numbers, and why y² = x³ + 7?">
           The constants are fixed by the standard (SEC 2) and the curve has no free parameters to
           tune, unlike some other standardised curves. That "nothing up my sleeve" property is part
-          of why Bitcoin's designer chose it.
+          of why people trust it.
         </Callout>
         <Secp256k1Constants />
       </Section>

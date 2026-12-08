@@ -2,16 +2,16 @@
 export const MESSAGE_PRESETS = [
   'Hello, hash!',
   'The quick brown fox jumps over the lazy dog',
-  'Pay Alice 5 coins',
-  'Pay Alice 500 coins',
+  'Meet Alice at 5 pm',
+  'Meet Alice at 5 am',
   'correct horse battery staple',
-  'I promise to pay the bearer on demand',
-  'Satoshi',
+  'I promise to keep this secret',
+  'Ada Lovelace',
   'Emoji work too: 🔐🧮',
 ] as const
 
 /** Short ones, for demos that process every bit or every byte of the message. */
-export const SHORT_PRESETS = ['abc', 'hash me', 'Hi!', 'blockchain', 'x', 'coin'] as const
+export const SHORT_PRESETS = ['abc', 'hash me', 'Hi!', 'cipher', 'x', 'key'] as const
 
 /** A message of 56+ bytes: long enough that SHA-256 needs a second block. */
 export const TWO_BLOCK_PRESET =

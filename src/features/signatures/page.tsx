@@ -18,7 +18,7 @@ export function SignaturesPage() {
           can only be produced by someone who holds a particular secret.
         </p>
         <p>
-          This chapter builds the scheme Bitcoin uses, <strong>ECDSA</strong>, from the pieces you
+          This chapter builds a widely deployed scheme, <strong>ECDSA</strong>, from the pieces you
           already have: a hash, a private key, a public key, and arithmetic on a curve.
         </p>
       </Lesson>
@@ -79,8 +79,8 @@ export function SignaturesPage() {
           <p>
             This is not hypothetical. In 2010 researchers showed Sony's PlayStation 3 signed its
             firmware with a constant k and recovered the master signing key. In 2013 a flaw in
-            Android's random generator made wallets repeat k, and Bitcoin was stolen from the
-            affected addresses. Flip the switch below to watch the attack succeed and fail.
+            Android's random generator made apps repeat k, and private keys were recovered from the
+            affected signatures. Flip the switch below to watch the attack succeed and fail.
           </p>
         </Lesson>
         <NonceReuseAttack />

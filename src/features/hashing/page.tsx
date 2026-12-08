@@ -69,7 +69,7 @@ export function HashingPage() {
         </Lesson>
         <Callout kind="takeaway" title="Why this matters">
           A one-character typo, one flipped bit in a downloaded file, one altered digit in a
-          payment: each produces a fingerprint that looks completely unrelated. That is how a
+          contract: each produces a fingerprint that looks completely unrelated. That is how a
           matching hash can vouch for an entire file.
         </Callout>
         <Avalanche />
