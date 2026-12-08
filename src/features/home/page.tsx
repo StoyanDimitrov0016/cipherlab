@@ -1,20 +1,19 @@
 import { Link } from '@tanstack/react-router'
-import { Eyebrow } from '@/shared/layout/eyebrow'
 import { NUMBERED_COURSE } from '@/shared/course'
 
 export function Home() {
   return (
-    <main className="mx-auto w-full max-w-5xl px-4 py-16 sm:py-24">
+    <main className="mx-auto w-full max-w-5xl px-4 pb-20 pt-10 sm:pt-14">
       <header className="max-w-3xl">
-        <Eyebrow>Cipherlab</Eyebrow>
-        <h1 className="mt-4 text-4xl font-semibold leading-tight sm:text-5xl">
-          Learn how Bitcoin works by operating each piece yourself.
+        <h1 className="text-4xl font-semibold leading-tight sm:text-5xl">
+          Learn cryptography by operating each piece yourself.
         </h1>
         <p className="mt-6 text-lg leading-8 text-foreground/85">
           Most explanations stop at "it scrambles the data". In this course every idea has a small
           live calculator beside the text: hash a sentence, flip a bit, add two points on a curve,
           forge a signature and watch it fail. Eleven chapters take you from a single hash function
-          to a working chain of blocks, using only the pieces you built along the way.
+          to signatures, key exchange and, in the last part, a working cryptocurrency, using only
+          the pieces you built along the way.
         </p>
         <p className="mt-4 text-sm text-muted-foreground">
           Read in order. Each chapter assumes the ones before it. Everything runs in your browser;
@@ -22,7 +21,7 @@ export function Home() {
         </p>
       </header>
 
-      <div className="mt-20 grid gap-16">
+      <div className="mt-14 grid gap-12">
         {NUMBERED_COURSE.map((part) => (
           <section key={part.title} className="grid gap-6 md:grid-cols-[14rem_1fr] md:gap-12">
             <div>

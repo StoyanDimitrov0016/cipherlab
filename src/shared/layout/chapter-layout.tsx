@@ -35,11 +35,11 @@ function NeighbourLink({ chapter, direction }: NeighbourLinkProps) {
 export function ChapterLayout({ chapter: to, children }: ChapterLayoutProps) {
   const { chapter, part, number, previous, next } = locateChapter(to)
   return (
-    <main className="mx-auto w-full max-w-5xl px-4 pb-24 pt-12">
+    <main className="mx-auto w-full max-w-5xl px-4 pb-24 pt-8">
       <Eyebrow>
-        Chapter {number} · {part.title}
+        Chapter {number}, {part.title}
       </Eyebrow>
-      <h1 className="mt-4 text-5xl font-semibold leading-[1.05] sm:text-6xl">{chapter.title}</h1>
+      <h1 className="mt-3 text-5xl font-semibold leading-[1.05] sm:text-6xl">{chapter.title}</h1>
       {children}
       <nav aria-label="Chapters" className="mt-24 flex justify-between gap-6 border-t pt-8">
         {previous ? <NeighbourLink chapter={previous} direction="previous" /> : <span />}
