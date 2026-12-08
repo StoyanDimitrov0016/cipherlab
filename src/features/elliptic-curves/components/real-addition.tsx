@@ -143,9 +143,9 @@ export function RealAddition() {
         />
       </div>
       <p className="mt-3 text-center text-xs text-muted-foreground">
-        <span className="text-primary">Teal</span> = P and Q and the line through them · grey =
-        where the line meets the curve again · <span className="text-signal">amber</span> = P + Q,
-        that grey point flipped over the x axis
+        <span className="text-primary">Teal</span> = P and Q and the line through them; grey = where
+        the line meets the curve again; <span className="text-signal">amber</span> = P + Q, that
+        grey point flipped over the x axis
       </p>
       <div className="mt-6 grid grid-cols-2 gap-6 border-t pt-6 sm:grid-cols-3">
         {vertical || addition === null ? (

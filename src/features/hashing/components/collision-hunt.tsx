@@ -36,7 +36,7 @@ export function CollisionHunt() {
       <div className="grid gap-8">
         <div>
           <label htmlFor="hunt-bits" className="text-sm text-muted-foreground">
-            Keep <span className="font-mono text-foreground">{bits}</span> bits ·{' '}
+            Keep <span className="font-mono text-foreground">{bits}</span> bits:{' '}
             {(2 ** bits).toLocaleString()} possible outputs
           </label>
           <Slider

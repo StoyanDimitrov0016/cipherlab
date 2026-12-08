@@ -5,8 +5,8 @@ import { HashText } from '@/shared/lesson/hash-text'
 const ROWS: readonly (readonly [string, string])[] = [
   ['Curve', 'y² = x³ + 7'],
   ['Prime p (the clock size)', SECP256K1.p.toString(16)],
-  ['Generator G · x', SECP256K1_G.x.toString(16)],
-  ['Generator G · y', SECP256K1_G.y.toString(16)],
+  ['Generator G, x', SECP256K1_G.x.toString(16)],
+  ['Generator G, y', SECP256K1_G.y.toString(16)],
   ['Order n (how many multiples before ∞)', SECP256K1_ORDER.toString(16)],
 ]
 

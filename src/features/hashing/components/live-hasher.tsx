@@ -34,7 +34,7 @@ export function LiveHasher() {
   const { text, setText, byteLength, digest, hex } = useLiveHasher({ initialText: 'Hello, hash!' })
   return (
     <>
-      <Widget label="Try it · SHA-256">
+      <Widget label="Try it: SHA-256">
         <MessageFieldHeader htmlFor="live-input" label="Your message">
           <PresetDice presets={MESSAGE_PRESETS} current={text} onPick={setText} />
         </MessageFieldHeader>
@@ -48,7 +48,7 @@ export function LiveHasher() {
         />
         <div className="mt-6 grid gap-6 md:grid-cols-[1fr_1.1fr] md:items-start">
           <div>
-            <Caption>Digest · 256 bits · always 64 hex characters</Caption>
+            <Caption>Digest: 256 bits, always 64 hex characters</Caption>
             <HashText className="mt-2 text-primary">{hex}</HashText>
             <p className="mt-3 text-xs text-muted-foreground">
               Input: {byteLength} byte{byteLength === 1 ? '' : 's'}. Output: always 32 bytes.

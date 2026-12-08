@@ -67,12 +67,12 @@ export function PointAddition() {
         />
       </div>
       <p className="mt-3 text-center text-xs text-muted-foreground">
-        <span className="text-primary">Teal</span> = P and Q (click a dot to move the selected one)
-        · <span className="text-signal">amber</span> = P + Q
+        <span className="text-primary">Teal</span> = P and Q (click a dot to move the selected one);{' '}
+        <span className="text-signal">amber</span> = P + Q
       </p>
       <div className="mt-6 min-h-40 border-t pt-6 font-mono text-sm leading-7">
         <p>
-          P = ({x1}, {y1}) · Q = ({x2}, {y2})
+          P = ({x1}, {y1}) and Q = ({x2}, {y2})
         </p>
         {kind === 'inverse' && (
           <p className="text-muted-foreground">

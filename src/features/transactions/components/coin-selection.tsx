@@ -21,7 +21,7 @@ export function CoinSelection() {
   })
   return (
     <Widget label="Build a payment from coins">
-      <Caption>Alice's unspent coins · choose which to spend</Caption>
+      <Caption>Alice's unspent coins: choose which to spend</Caption>
       <ToggleGroup
         type="multiple"
         variant="outline"

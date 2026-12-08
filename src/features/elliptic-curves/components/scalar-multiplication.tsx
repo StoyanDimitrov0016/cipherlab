@@ -65,8 +65,8 @@ export function ScalarMultiplication() {
         />
       </div>
       <p className="mt-3 text-center text-xs text-muted-foreground">
-        <span className="text-primary">Teal, large</span> = the generator G · small teal = G, 2G, 3G
-        … up to k · <span className="text-signal">amber</span> = k·G
+        <span className="text-primary">Teal, large</span> = the generator G; small teal = G, 2G, 3G
+        … up to k; <span className="text-signal">amber</span> = k·G
       </p>
       <div className="mt-6 grid grid-cols-2 gap-6 border-t pt-6 sm:grid-cols-4">
         <Stat label="G" value={describe(group.generator)} />

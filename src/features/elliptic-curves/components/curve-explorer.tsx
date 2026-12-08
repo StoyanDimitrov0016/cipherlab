@@ -38,7 +38,7 @@ export function CurveExplorer() {
         />
       </div>
       <p className="mt-3 text-center text-xs text-muted-foreground">
-        <span className="text-signal">Amber</span> = the smooth curve, where it fits ·{' '}
+        <span className="text-signal">Amber</span> = the smooth curve, where it fits;{' '}
         <span className="text-foreground">grey dots</span> = the actual points modulo {p}
       </p>
       <div className="mt-6 grid grid-cols-2 gap-6 border-t pt-6 sm:grid-cols-3">

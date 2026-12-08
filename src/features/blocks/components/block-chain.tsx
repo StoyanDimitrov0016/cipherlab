@@ -28,7 +28,7 @@ export function BlockChain() {
         {chain.map(({ previousHash, view, valid }, i) => (
           <li key={drafts[i].id} className="grid gap-4 border-t pt-6 md:grid-cols-[1fr_1.4fr]">
             <div>
-              <Caption>Block {i + 1} · transactions</Caption>
+              <Caption>Block {i + 1} transactions</Caption>
               <Textarea
                 aria-label={`Transactions of block ${i + 1}`}
                 value={drafts[i].transactions}
@@ -47,7 +47,7 @@ export function BlockChain() {
                 <HashText className="text-xs text-foreground/90">{view.merkleRoot}</HashText>
               </div>
               <div>
-                <Caption>Block hash · nonce {drafts[i].nonce.toLocaleString()}</Caption>
+                <Caption>Block hash, nonce {drafts[i].nonce.toLocaleString()}</Caption>
                 <HashText className="text-xs">
                   <span className="text-primary">{view.hash.slice(0, TARGET_ZEROS)}</span>
                   <span className={valid ? 'text-foreground/90' : 'text-signal'}>

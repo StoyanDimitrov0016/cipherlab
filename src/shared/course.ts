@@ -45,8 +45,8 @@ export interface CoursePart {
  */
 export const COURSE: readonly CoursePart[] = [
   {
-    title: 'Part 1 · Primitives',
-    summary: 'The building blocks, one at a time, with no blockchain in sight.',
+    title: 'Part 1: Primitives',
+    summary: 'The building blocks, one at a time.',
     chapters: [
       {
         title: 'Hashing',
@@ -84,7 +84,7 @@ export const COURSE: readonly CoursePart[] = [
     ],
   },
   {
-    title: 'Part 2 · Keys, signatures & secrets',
+    title: 'Part 2: Keys, signatures & secrets',
     summary: 'Using the primitives to prove who you are and to keep things private.',
     chapters: [
       {
@@ -110,8 +110,9 @@ export const COURSE: readonly CoursePart[] = [
     ],
   },
   {
-    title: 'Part 3 · Bitcoin',
-    summary: 'Now we combine everything above, with live widgets that connect the pieces.',
+    title: 'Part 3: Cryptocurrencies',
+    summary:
+      'Everything above put to work. Bitcoin serves as the worked example of keys, hashes and signatures combined into a working system.',
     chapters: [
       {
         title: 'Addresses & wallets',

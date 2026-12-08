@@ -57,13 +57,13 @@ export function RoundsStep({ round, previousRegisters, onRoundChange }: RoundsSt
         ))}
       </dl>
       <p className="mt-3 font-mono text-xs text-muted-foreground">
-        W[{round.t}] = {word(round.w)} · K[{round.t}] = {word(round.k)} · temp1 ={' '}
-        {word(round.temp1)} · temp2 = {word(round.temp2)}
+        W[{round.t}] = {word(round.w)}, K[{round.t}] = {word(round.k)}, temp1 = {word(round.temp1)},
+        temp2 = {word(round.temp2)}
       </p>
       <FormulaDetails>
         <p>temp1 = h + Σ1(e) + Ch(e,f,g) + K[t] + W[t]</p>
         <p>temp2 = Σ0(a) + Maj(a,b,c)</p>
-        <p>new a = temp1 + temp2 · new e = d + temp1 · every other register moves down one slot</p>
+        <p>new a = temp1 + temp2; new e = d + temp1; every other register moves down one slot</p>
         <p className="mt-2 font-sans">
           Ch picks bits from f or g depending on e; Maj takes the majority vote of a, b, c; Σ0 and
           Σ1 are different bundles of three rotations XOR-ed together.

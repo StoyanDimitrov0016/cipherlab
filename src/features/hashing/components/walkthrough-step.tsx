@@ -18,7 +18,7 @@ export function WalkthroughStep({ number, title, dataLabel, why, children }: Wal
   return (
     <>
       <Subheading>
-        Step {number} · {title}
+        Step {number}: {title}
       </Subheading>
       <Lesson>{why}</Lesson>
       <Widget label={dataLabel}>{children}</Widget>

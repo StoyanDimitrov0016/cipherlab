@@ -17,7 +17,7 @@ export function TransactionLab() {
   const { attack, setAttack, tx, signatureHex, checks, accepted } = useTransactionLab()
   return (
     <Widget label="Validate a transaction">
-      <Caption>Alice owns one coin of 50 and pays Bob · choose what goes wrong</Caption>
+      <Caption>Alice owns one coin of 50 and pays Bob: choose what goes wrong</Caption>
       <ToggleGroup
         type="single"
         variant="outline"

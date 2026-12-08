@@ -59,15 +59,15 @@ export function CollisionVerdict({ analysis }: CollisionVerdictProps) {
       </div>
       <div className="grid gap-5 md:grid-cols-2">
         <div className="grid gap-3">
-          <Caption>MD5 · A ({analysis?.lengthA ?? '–'} bytes)</Caption>
+          <Caption>MD5, message A ({analysis?.lengthA ?? '–'} bytes)</Caption>
           <HexDiff hex={analysis?.md5A ?? PLACEHOLDER} against={analysis?.md5B} />
-          <Caption>MD5 · B ({analysis?.lengthB ?? '–'} bytes)</Caption>
+          <Caption>MD5, message B ({analysis?.lengthB ?? '–'} bytes)</Caption>
           <HexDiff hex={analysis?.md5B ?? PLACEHOLDER} against={analysis?.md5A} />
         </div>
         <div className="grid gap-3">
-          <Caption>SHA-256 · A</Caption>
+          <Caption>SHA-256, message A</Caption>
           <HexDiff hex={analysis?.sha256A ?? PLACEHOLDER.repeat(2)} against={analysis?.sha256B} />
-          <Caption>SHA-256 · B</Caption>
+          <Caption>SHA-256, message B</Caption>
           <HexDiff hex={analysis?.sha256B ?? PLACEHOLDER.repeat(2)} against={analysis?.sha256A} />
         </div>
       </div>

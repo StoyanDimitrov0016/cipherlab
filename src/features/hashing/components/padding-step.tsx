@@ -48,9 +48,9 @@ export function PaddingStep({ padded, padding }: PaddingStepProps) {
       </p>
       <p className="mt-3 text-xs text-muted-foreground">
         <span className="text-foreground">white</span> = your {padding.messageLength} byte
-        {padding.messageLength === 1 ? '' : 's'} · <span className="text-signal">amber</span> = the
-        0x80 marker · <span className="text-muted-foreground/60">grey</span> = {padding.zeroBytes}{' '}
-        zero byte{padding.zeroBytes === 1 ? '' : 's'} · <span className="text-primary">teal</span> =
+        {padding.messageLength === 1 ? '' : 's'}; <span className="text-signal">amber</span> = the
+        0x80 marker; <span className="text-muted-foreground/60">grey</span> = {padding.zeroBytes}{' '}
+        zero byte{padding.zeroBytes === 1 ? '' : 's'}; <span className="text-primary">teal</span> =
         length in bits ({padding.lengthBits.toString()})
       </p>
     </WalkthroughStep>

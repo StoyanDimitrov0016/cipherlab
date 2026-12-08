@@ -26,7 +26,7 @@ export function RandomKeyGenerator() {
       </div>
       <div className="mt-6 grid gap-6 md:grid-cols-[1fr_1.1fr] md:items-start">
         <div>
-          <Caption>The key · 32 bytes · 64 hex characters</Caption>
+          <Caption>The key: 32 bytes, 64 hex characters</Caption>
           <HashText className="mt-2 text-primary">{toHex(key)}</HashText>
           <div className="mt-6 grid grid-cols-2 gap-6">
             <Stat label="Bits set to 1" value={`${ones} / 256`} />

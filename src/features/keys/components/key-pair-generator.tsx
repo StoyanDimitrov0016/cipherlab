@@ -30,19 +30,19 @@ export function KeyPairGenerator() {
 
       <div className="mt-6 grid gap-5 border-t pt-6">
         <div>
-          <Caption>Public key · x coordinate</Caption>
+          <Caption>Public key, x coordinate</Caption>
           <HashText className="mt-1 text-primary">
             {pair?.point.x.toString(16).padStart(64, '0') ?? '·'.repeat(64)}
           </HashText>
         </div>
         <div>
-          <Caption>Public key · y coordinate</Caption>
+          <Caption>Public key, y coordinate</Caption>
           <HashText className="mt-1 text-primary">
             {pair?.point.y.toString(16).padStart(64, '0') ?? '·'.repeat(64)}
           </HashText>
         </div>
         <div>
-          <Caption>Compressed form · 33 bytes: parity of y, then x</Caption>
+          <Caption>Compressed form, 33 bytes: parity of y, then x</Caption>
           <HashText className="mt-1 text-foreground/90">
             {pair?.compressed ?? '·'.repeat(66)}
           </HashText>
