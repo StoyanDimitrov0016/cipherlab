@@ -12,7 +12,10 @@ export default defineConfig({
     devtools(),
     cloudflare({ viteEnvironment: { name: 'ssr' } }),
     tailwindcss(),
-    tanstackStart(),
+    // Pages are rendered once at build time and served as static assets. Several
+    // chapters run real cryptography while rendering, which would exceed the
+    // per-request CPU limit of a Worker, and nothing here depends on the visitor.
+    tanstackStart({ prerender: { enabled: true, crawlLinks: true, failOnError: true } }),
     viteReact(),
     // React Compiler memoizes automatically: no useMemo/useCallback/memo in app code.
     babel({ presets: [reactCompilerPreset()] }),

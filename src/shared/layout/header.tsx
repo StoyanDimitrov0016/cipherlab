@@ -12,9 +12,7 @@ export default function Header() {
           >
             <Hash className="size-4" />
           </span>
-          <span className="text-base font-semibold tracking-tight text-foreground">
-            Cryptography, by hand
-          </span>
+          <span className="text-base font-semibold tracking-tight text-foreground">Cipherlab</span>
         </Link>
         <div className="flex items-center gap-5 text-sm font-medium">
           <Link

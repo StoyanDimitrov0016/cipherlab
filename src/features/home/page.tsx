@@ -6,7 +6,7 @@ export function Home() {
   return (
     <main className="mx-auto w-full max-w-5xl px-4 py-16 sm:py-24">
       <header className="max-w-3xl">
-        <Eyebrow>Cryptography, by hand</Eyebrow>
+        <Eyebrow>Cipherlab</Eyebrow>
         <h1 className="mt-4 text-4xl font-semibold leading-tight sm:text-5xl">
           Learn how Bitcoin works by operating each piece yourself.
         </h1>

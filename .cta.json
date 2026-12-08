@@ -1,5 +1,5 @@
 {
-  "projectName": "interactive-crypto",
+  "projectName": "cipherlab",
   "mode": "file-router",
   "bundler": "vite",
   "typescript": true,
